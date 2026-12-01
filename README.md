@@ -26,4 +26,12 @@ npm run dev
 
 ## Production Build & Cloud Hosting (Zero Self-Host)
 
-Built with **React + Vite + Tailwind CSS v4 + Lucide Icons** — deploy directly to **Vercel** or **Cloudflare Pages** (`npm run build` outputs to `dist/`). Recommended managed backend stack: **Supabase** (Postgres + PostGIS + Auth), **Stripe Connect Express** (Escrow & Split Payouts), and **EasyPost / Shippo** (Two-leg Wabi Crate™ shipping labels).
+Built with **React + Vite + Tailwind CSS v4 + Lucide Icons** for rapid prototyping (`npm run build` outputs to `dist/`).
+
+## Team Collaboration, Architecture & Agent Directives
+
+See **[`AGENTS.md`](AGENTS.md)** for the full engineering and product directives — including:
+- Modular folder split plan for multi-person collaboration (and migration path to **Next.js App Router + TypeScript + Vercel**)
+- Managed backend stack (**Supabase Postgres + Drizzle ORM**, **Cloudflare R2 + UploadThing**, **Stripe Connect / OPP** with legal payment wording caveats, **Supabase Realtime**, **Sendcloud / Shippo**, **Resend**)
+- Non-negotiable coding rules (integer cents for money, `JSONB` `attributes`, direct-to-storage photo uploads, webhook-driven order state) and the 3-phase build roadmap.
+
